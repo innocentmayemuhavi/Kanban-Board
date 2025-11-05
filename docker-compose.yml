@@ -1,0 +1,19 @@
+version: "3.8"
+
+services:
+  kanban-board:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: kanban-board
+    ports:
+      - "3000:80"
+    restart: unless-stopped
+    environment:
+      - NODE_ENV=production
+    networks:
+      - kanban-network
+
+networks:
+  kanban-network:
+    driver: bridge

@@ -1,0 +1,57 @@
+{
+  "columns": [
+    {
+      "id": "column-todo",
+      "title": "To Do",
+      "cards": [
+        {
+          "id": "card-design-wireframes",
+          "title": "Design onboarding wireframes",
+          "description": "Outline primary screens for the onboarding funnel and share with design team.",
+          "assignee": "Avery Thompson",
+          "priority": "high"
+        },
+        {
+          "id": "card-update-copy",
+          "title": "Update marketing copy",
+          "description": "Refresh the product positioning in the hero banner ahead of launch.",
+          "assignee": "Kai Patel",
+          "priority": "medium"
+        }
+      ]
+    },
+    {
+      "id": "column-in-progress",
+      "title": "In Progress",
+      "cards": [
+        {
+          "id": "card-build-api",
+          "title": "Build analytics API",
+          "description": "Expose event aggregation endpoint with pagination and filtering.",
+          "assignee": "Jordan Lee",
+          "priority": "high"
+        },
+        {
+          "id": "card-set-up-tests",
+          "title": "Set up smoke tests",
+          "description": "Automate nightly regression suite covering critical flows.",
+          "assignee": "Morgan Rivera",
+          "priority": "low"
+        }
+      ]
+    },
+    {
+      "id": "column-done",
+      "title": "Done",
+      "cards": [
+        {
+          "id": "card-release-notes",
+          "title": "Publish release notes",
+          "description": "Compile highlights from the latest release for customer success.",
+          "assignee": "Samira Chen",
+          "priority": "medium"
+        }
+      ]
+    }
+  ]
+}
